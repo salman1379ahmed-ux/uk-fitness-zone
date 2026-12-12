@@ -2,299 +2,261 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>UK Fitness Zone – Karachi's Best Gym For Men | Gents Only</title>
-<meta name="description" content="UK Fitness Zone is a premium gents only gym in North Nazimabad, Karachi. Open 8 AM to 11 AM & 5 PM to 1 AM daily. Rated 5.0 by members.">
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UK Fitness Zone - Karachi's Best Gym For Men | North Nazimabad</title>
+<meta name="description" content="UK Fitness Zone - Karachi's Best Gym For Men Only in North Nazimabad. 5.0 Rated. Owner Muhammad Ubaid Khan. Timing 8AM-11AM & 5PM-1AM. Call 0312-2865302">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--black:#000;--panel:#0d0d0d;--line:#2a2410;--gold:#d4a62a;--gold-lt:#f2cf6b;--text:#f3efe4;--muted:#a9a290;--wa:#25d366}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{background:var(--black);color:var(--text);font-family:'Barlow',Arial,sans-serif;line-height:1.6;font-size:16px;overflow-x:hidden}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:#000;color:#fff;overflow-x:hidden}
+h1,h2,h3,.os{font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.5px}
+a{text-decoration:none;color:inherit}
 img{max-width:100%;display:block}
-a{color:inherit;text-decoration:none}
-h1,h2,h3{font-family:'Barlow Condensed',sans-serif;line-height:1.05;overflow-wrap:break-word}
-.wrap{width:min(1160px,100% - 32px);margin:auto}
-section{padding:72px 0}
-.title{font-size:clamp(32px,6vw,54px);font-weight:800;text-transform:uppercase;margin-bottom:10px}
-.title span{color:var(--gold)}
-.sub{color:var(--muted);max-width:620px;margin-bottom:36px}
-.gold-bar{width:64px;height:4px;background:linear-gradient(90deg,var(--gold),var(--gold-lt));margin-bottom:18px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:19px;letter-spacing:1px;text-transform:uppercase;padding:14px 28px;border-radius:4px;border:2px solid var(--gold);cursor:pointer;white-space:nowrap}
-.btn-gold{background:linear-gradient(135deg,var(--gold-lt),var(--gold));color:#000}
-.btn-line{background:transparent;color:var(--gold-lt)}
-header{position:sticky;top:0;z-index:50;background:rgba(0,0,0,.94);border-bottom:1px solid var(--line)}
-.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
-.logo{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:28px;color:var(--gold-lt);display:flex;align-items:center;gap:10px}
-.logo i{font-style:normal;display:grid;place-items:center;width:38px;height:38px;background:var(--gold);color:#000;border-radius:4px;font-size:20px;flex-shrink:0}
-.logo b{color:var(--text)}
-nav ul{display:flex;gap:26px;list-style:none;align-items:center}
-nav a.link{font-weight:500;font-size:15px}
-.call{padding:9px 20px;font-size:17px}
-.burger{display:none;background:none;border:1px solid var(--gold);color:var(--gold-lt);width:44px;height:44px;border-radius:4px;font-size:22px;cursor:pointer}
-.hero{position:relative;min-height:calc(100vh - 68px);display:flex;align-items:center;padding:60px 0;background:linear-gradient(135deg,#0d0d0d 0%,#1a1405 50%,#000 100%)}
-.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.92) 0%,rgba(0,0,0,.72) 55%,rgba(0,0,0,.45) 100%)}
-.hero .wrap{position:relative}
-.tag{display:inline-block;border:1px solid var(--gold);color:var(--gold-lt);padding:7px 16px;font-weight:600;font-size:13px;letter-spacing:2px;margin-bottom:22px;background:rgba(212,166,42,.08);line-height:1.5}
-.hero h1{font-size:clamp(40px,9vw,92px);font-weight:800;text-transform:uppercase;max-width:860px;margin-bottom:18px}
-.hero h1 em{font-style:normal;color:var(--gold)}
-.rating-box{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:14px 0 22px;background:rgba(255,255,255,.06);border:1px solid var(--line);padding:12px 16px;border-radius:6px;max-width:520px}
-.rating-box .stars{color:#f2cf6b;font-size:22px;letter-spacing:2px}
-.rating-box .r-text{color:#fff;font-weight:700;font-size:18px}
-.rating-box .r-sub{color:#a9a290;font-size:14px}
-.hero .lead{font-size:clamp(18px,2.6vw,24px);font-weight:500;margin-bottom:8px}
-.hero .lead b{color:var(--gold-lt)}
-.hero .time{color:var(--muted);margin-bottom:32px}
-.hero .time strong{color:var(--gold-lt)}
-.cta{display:flex;flex-wrap:wrap;gap:14px}
-.grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
-.why{background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--gold);padding:28px 24px}
-.why h3{font-size:27px;color:var(--gold-lt);margin-bottom:4px;text-transform:uppercase}
-.why h4{font-size:16px;font-weight:600;margin-bottom:10px}
-.why p{color:var(--muted);font-size:15px}
-.timing{background:var(--panel);border-block:1px solid var(--line)}
-.tbox{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-.card{border:1px solid var(--gold);padding:32px 28px;background:#000;overflow-wrap:break-word}
-.card h3{font-size:30px;color:var(--gold-lt);text-transform:uppercase;margin-bottom:10px}
-.card .big{font-family:'Barlow Condensed',sans-serif;font-size:clamp(28px,5vw,44px);font-weight:700;line-height:1.15}
-.card p{color:var(--muted);margin-top:8px}
-.progs{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
-.prog{border:1px solid var(--line);background:var(--panel);padding:26px 20px;font-family:'Barlow Condensed',sans-serif;font-size:22px;font-weight:700;text-transform:uppercase;border-left:4px solid var(--gold);line-height:1.2}
-.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px;padding-top:14px}
-.plan{position:relative;display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);padding:30px 26px;overflow:visible}
-.plan.hot{border:2px solid var(--gold);background:linear-gradient(180deg,#1a1405,#0d0d0d)}
-.badge{position:absolute;top:-14px;left:22px;background:var(--gold-lt);color:#000;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:14px;letter-spacing:1.5px;padding:4px 14px;white-space:nowrap;z-index:2}
-.plan h3{font-size:24px;text-transform:uppercase}
-.plan .per{color:var(--muted);font-size:14px;margin-bottom:12px}
-.price{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:52px;color:var(--gold-lt);line-height:1;margin-bottom:18px}
-.price small{font-size:22px;margin-right:4px;color:var(--gold)}
-.plan ul{list-style:none;margin-bottom:26px;flex:1}
-.plan li{padding:8px 0 8px 26px;position:relative;border-bottom:1px solid #1b1b1b;font-size:15px}
-.plan li::before{content:"";position:absolute;left:2px;top:15px;width:12px;height:6px;border-left:2px solid var(--gold);border-bottom:2px solid var(--gold);transform:rotate(-45deg)}
-.poster{margin-top:48px;text-align:center}
-.poster h3{font-size:32px;text-transform:uppercase;margin-bottom:16px;color:var(--gold-lt)}
-.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
-.gallery figure{aspect-ratio:4/3;overflow:hidden;border:1px solid var(--line);background:var(--panel)}
-.gallery img{width:100%;height:100%;object-fit:cover}
-.faq{max-width:820px}
-details{border:1px solid var(--line);background:var(--panel);margin-bottom:12px}
-summary{cursor:pointer;list-style:none;padding:18px 54px 18px 20px;font-weight:600;font-size:17px;position:relative}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);color:var(--gold);font-size:28px}
-details[open]{border-color:var(--gold)}
-details[open] summary::after{content:"–"}
-details p{padding:0 20px 20px;color:var(--muted)}
-.contact{background:linear-gradient(135deg,var(--gold),var(--gold-lt));color:#000;text-align:center}
-.contact h2{font-size:clamp(32px,7vw,64px);font-weight:800;text-transform:uppercase;margin-bottom:10px}
-.contact p{font-weight:500;max-width:620px;margin:0 auto 26px;padding:0 12px}
-.contact .cta{justify-content:center}
-.contact .btn{border-color:#000}
-.contact .b1{background:#000;color:var(--gold-lt)}
-.contact .b2{background:transparent;color:#000}
-footer{padding:28px 0 110px;text-align:center;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
-.wa{position:fixed;right:16px;bottom:16px;z-index:60;width:58px;height:58px;border-radius:50%;background:var(--wa);display:grid;place-items:center;font-size:28px;box-shadow:0 4px 14px rgba(0,0,0,.5)}
-@media(max-width:860px){
-.burger{display:block}
-nav ul{display:none;position:absolute;top:68px;left:0;right:0;flex-direction:column;background:#000;border-bottom:1px solid var(--gold);padding:8px 16px 18px}
-nav ul.open{display:flex}
-nav li{border-bottom:1px solid #1b1b1b}
-nav a.link{display:block;padding:14px 4px;font-size:17px}
-nav li:last-child{border:0;padding-top:14px}
-.call{width:100%}
-.tbox{grid-template-columns:1fr}
-section{padding:52px 0}
-.logo{font-size:22px}
-.hero h1{font-size:44px}
-.btn{width:100%;max-width:340px}
-.cta{flex-direction:column}
-.rating-box{padding:10px 12px}
-}
+.yellow{color:#FFC107}
+.btn{display:inline-block;background:#FFC107;color:#000;font-weight:800;padding:15px 28px;border-radius:6px;font-size:15px;letter-spacing:.5px;text-transform:uppercase}
+.btn-outline{display:inline-block;border:2px solid #FFC107;color:#FFC107;font-weight:700;padding:13px 26px;border-radius:6px;font-size:14px;text-transform:uppercase}
+section{padding:55px 18px}
+.wrap{max-width:1100px;margin:0 auto}
+.label{color:#FFC107;font-weight:800;letter-spacing:2px;font-size:13px;margin-bottom:10px}
+h2{font-size:32px;line-height:1.15;margin-bottom:12px}
+p.sub{color:#bbb;line-height:1.6;font-size:15px}
+/* HEADER */
+header{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(0,0,0,.92);display:flex;justify-content:space-between;align-items:center;padding:12px 16px;border-bottom:1px solid #222}
+.logo{font-family:'Oswald';font-size:20px;font-weight:700;display:flex;align-items:center;gap:8px}
+.logo span{background:#FFC107;color:#000;padding:4px 8px;border-radius:4px;font-size:16px}
+.menu{font-size:28px;cursor:pointer;color:#FFC107}
+nav{display:none;position:fixed;top:0;right:0;bottom:0;width:78%;background:#111;z-index:200;padding:20px}
+nav a{display:block;padding:14px 0;border-bottom:1px solid #222;font-weight:600}
+nav .close{font-size:28px;text-align:right;color:#FFC107;cursor:pointer}
+/* HERO SLIDER */
+.hero{margin-top:60px;position:relative;min-height:92vh;display:flex;align-items:center;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background-size:cover;background-position:center;transition:opacity .8s;opacity:0}
+.hero-bg.active{opacity:1}
+.hero::after{content:'';position:absolute;inset:0;background:linear-gradient(to bottom,rgba(0,0,0,.65),rgba(0,0,0,.85))}
+.hero-in{position:relative;z-index:2;padding:30px 18px;width:100%;max-width:1100px;margin:0 auto}
+.badge{border:1px solid #FFC107;color:#FFC107;display:inline-block;padding:8px 12px;font-size:11px;letter-spacing:1.5px;font-weight:700;border-radius:20px;margin-bottom:16px}
+.hero h1{font-size:42px;line-height:1.05}
+.hero h1 span{color:#FFC107}
+.stars{color:#FFC107;font-size:20px;margin:14px 0 6px}
+.rating{font-size:13px;color:#ddd}
+.hero p{color:#eee;line-height:1.6;margin:14px 0 8px;font-size:15px}
+.hero p b{color:#FFC107}
+.hero-btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.dots{display:flex;gap:8px;margin-top:28px}
+.dot{width:26px;height:6px;background:#555;border-radius:20px;cursor:pointer}
+.dot.active{background:#FFC107;width:38px}
+.arrow{position:absolute;top:50%;z-index:3;width:42px;height:42px;border:1px solid rgba(255,255,255,.4);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:20px;cursor:pointer;background:rgba(0,0,0,.4)}
+.arrow.l{left:10px}.arrow.r{right:10px}
+/* CARDS */
+.grid{display:grid;gap:14px;margin-top:22px}
+.card{background:#111;border:1px solid #222;border-radius:12px;padding:22px}
+.card h3{font-size:20px;color:#FFC107;margin-bottom:8px}
+.card p{color:#bbb;font-size:14px;line-height:1.6}
+.icon{width:54px;height:54px;background:#FFC107;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;margin-bottom:14px}
+/* TIMING */
+.timing{background:#0d0d0d;border:1px solid #222;border-radius:14px;padding:24px;margin-top:20px}
+.timing-row{display:flex;justify-content:space-between;align-items:center;padding:16px 0;border-bottom:1px solid #222}
+.timing-row:last-child{border:0}
+.timing-row b{font-size:18px}
+.timing-row span{color:#FFC107;font-weight:800;font-size:17px}
+/* PROGRAMS */
+.prog{display:grid;gap:12px;margin-top:22px}
+.prog div{background:#111;border-left:4px solid #FFC107;padding:18px;border-radius:8px}
+.prog b{font-size:18px;display:block;margin-bottom:4px}
+.prog span{color:#aaa;font-size:13px}
+/* PHYSIO */
+.physio{background:#FFC107;color:#000;border-radius:14px;padding:24px;margin-top:10px}
+.physio h2{color:#000}
+.physio p{color:#333;line-height:1.6;font-size:14px}
+.physio-list{display:grid;gap:10px;margin-top:16px}
+.physio-list div{background:#000;color:#fff;padding:14px;border-radius:8px;font-weight:600;font-size:14px}
 </style>
 </head>
 <body>
-<a class="wa" href="https://wa.me/923282969137?text=Assalam%20u%20alaikum%20mujhe%20UK%20Fitness%20Zone%20join%20karna%20hai" target="_blank">💬</a>
-<header><div class="wrap nav">
-<a href="#top" class="logo"><i>UK</i><span>FITNESS <b>ZONE</b></span></a>
-<nav><ul id="menu">
-<li><a class="link" href="#why">Why Us</a></li>
-<li><a class="link" href="#timing">Timing</a></li>
-<li><a class="link" href="#programs">Programs</a></li>
-<li><a class="link" href="#physio">Physio</a></li>
-<li><a class="link" href="#plans">Plans</a></li>
-<li><a class="link" href="#supplements">Supplements</a></li>
-<li><a class="link" href="#reviews">Reviews</a></li>
-<li><a class="link" href="#faq">FAQ</a></li>
-<li><a class="btn btn-gold call" href="tel:03122865302">Call: 0312-2865302</a></li>
-</ul></nav>
-<button class="burger" id="burger">&#9776;</button>
-</div></header>
-<main id="top">
-<section class="hero"><div class="wrap">
-<span class="tag">KARACHI'S PREMIUM GYM - FOR MEN ONLY | NORTH NAZIMABAD</span>
-<h1>UK Fitness Zone – <em>Karachi's Best Gym</em> For Men</h1>
-<div class="rating-box"><span class="stars">★★★★★</span><span class="r-text">5.0 Rating</span><span class="r-sub">| 100+ Happy Members | Rated on Google</span></div>
-<p class="lead"><b>GENTS ONLY</b> - Increase Your Muscle Power. Stronger Body = Stronger Mind.</p>
-<p class="time">Owner & Certified Trainer: <strong>Muhammad Ubaid Khan</strong> | Timing: <strong>8 AM - 11 AM & 5 PM - 1 AM</strong></p>
-<div class="cta">
-<a class="btn btn-gold" href="https://wa.me/923282969137?text=Assalam-o-Alaikum%2C%20mujhe%20UK%20Fitness%20Zone%20join%20karna%20hai" target="_blank">Book Your Free Visit</a>
-<a class="btn btn-line" href="#plans">View Plans</a>
+
+<header>
+<div class="logo"><span>UK</span> FITNESS ZONE</div>
+<div class="menu" onclick="document.getElementById('nav').style.display='block'">☰</div>
+</header>
+<nav id="nav">
+<div class="close" onclick="document.getElementById('nav').style.display='none'">✕</div>
+<a href="#home">Home</a><a href="#why">Why Choose Us</a><a href="#timing">Gym Timing</a><a href="#programs">Programs</a><a href="#physio">Physio Services</a><a href="#plans">Membership Plans</a><a href="#reviews">Reviews</a><a href="#gallery">Inside The Gym</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
+<a href="https://wa.me/923282969137" style="color:#FFC107">WhatsApp Now →</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home" style="padding:0">
+<div class="hero-bg active" style="background-image:url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1200&q=80')"></div>
+<div class="hero-bg" style="background-image:url('https://images.unsplash.com/photo-1571902943202-507ec2618e8f?w=1200&q=80')"></div>
+<div class="hero-bg" style="background-image:url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=1200&q=80')"></div>
+<div class="arrow l" onclick="changeSlide(-1)">‹</div>
+<div class="arrow r" onclick="changeSlide(1)">›</div>
+<div class="hero-in">
+<div class="badge">KARACHI'S PREMIUM GYM — FOR MEN ONLY | NORTH NAZIMABAD</div>
+<h1>UK FITNESS ZONE -<br><span>KARACHI'S BEST<br>GYM FOR MEN</span></h1>
+<div class="stars">★★★★★ <span style="color:#fff;font-size:14px">5.0 Rating</span></div>
+<div class="rating">100+ Happy Members | Rated on Google</div>
+<p><b>GENTS ONLY</b> — Increase Your Muscle Power. Stronger Body = Stronger Mind.</p>
+<p>Owner & Certified Trainer: <b>Muhammad Ubaid Khan</b> | Timing: <b>8 AM - 11 AM & 5 PM - 1 AM</b></p>
+<div class="hero-btns">
+<a class="btn" href="https://wa.me/923282969137?text=Assalam-o-Alaikum!%20I%20want%20to%20book%20my%20FREE%20visit%20at%20UK%20Fitness%20Zone">Book Your Free Visit</a>
+<a class="btn-outline" href="#plans">View Plans</a>
 </div>
-</div></section>
+<div class="dots"><div class="dot active" onclick="goSlide(0)"></div><div class="dot" onclick="goSlide(1)"></div><div class="dot" onclick="goSlide(2)"></div></div>
+</div>
+</section>
+
+<!-- WHY CHOOSE US -->
 <section id="why"><div class="wrap">
-<div class="gold-bar"></div>
-<h2 class="title">Why Choose <span>Us</span></h2>
-<p class="sub">Everything a serious man needs to build strength, in one focused space.</p>
-<div class="grid4">
-<article class="why"><h3>Modern Equipment</h3><h4>Modern Gym Equipment in Karachi</h4><p>Upgraded strength machines, free weights, and cardio stations, so every workout stays efficient and safe.</p></article>
-<article class="why"><h3>Custom Diet Plan</h3><h4>Custom Diet Plan With Every Program</h4><p>Your trainer builds a nutrition guide around your routine, budget, and daily schedule.</p></article>
-<article class="why"><h3>Professional Training</h3><h4>Professional Training Plan for Every Level</h4><p>Structured plan from first-week fundamentals to advanced strength and hypertrophy blocks.</p></article>
-<article class="why"><h3>Mens Only</h3><h4>100% Gents Only Gym</h4><p>Train in a comfortable, focused, brotherhood environment with no disturbance.</p></article>
-</div></div></section>
-<section id="why"><div class="wrap">
-<div class="gold-bar"></div>
-<h2 class="title">Why Choose <span>Us</span></h2>
-<p class="sub">Everything a serious man needs to build strength, in one focused space.</p>
-<div class="grid4">
-<article class="why"><h3>Modern Equipment</h3><h4>Modern Gym Equipment in Karachi</h4><p>Upgraded strength machines, free weights, and cardio stations, so every workout stays efficient and safe.</p></article>
-<article class="why"><h3>Custom Diet Plan</h3><h4>Custom Diet Plan With Every Program</h4><p>Your trainer builds a nutrition guide around your routine, budget, and daily schedule.</p></article>
-<article class="why"><h3>Professional Training</h3><h4>Professional Training Plan for Every Level</h4><p>Structured plan from first-week fundamentals to advanced strength and hypertrophy blocks.</p></article>
-<article class="why"><h3>Mens Only</h3><h4>100% Gents Only Gym</h4><p>Train in a comfortable, focused, brotherhood environment with no disturbance.</p></article>
-</div></div></section>
-<section id="timing" class="timing"><div class="wrap">
-<div class="gold-bar"></div>
-<h2 class="title">Gym <span>Timing</span></h2>
-<div class="tbox" style="margin-top:28px">
-<div class="card"><h3>Gents Timing</h3><div class="big">8:00 AM - 11:00 AM</div><p>Morning Session - Open 7 Days</p><div class="big" style="margin-top:20px">5:00 PM - 1:00 AM</div><p>Evening Session - Open 7 Days - Gents Only</p></div>
-<div class="card"><h3>Address</h3><div class="big" style="font-size:clamp(22px,3.4vw,30px)">Plot No. 178, Moosa Colony Block 4, Near City College, North Nazimabad, Karachi</div><p style="margin-top:12px">Call: 0312-2865302 | WhatsApp: 0328-2969137</p><a href="https://maps.app.goo.gl/QYSbLWgonNka5twz9" target="_blank" style="display:inline-block;margin-top:14px;background:#d4a62a;color:#000;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:18px;letter-spacing:1px;padding:12px 24px;border-radius:4px">📍 VIEW ON GOOGLE MAPS</a></div>
-</div></div></section>
-<section id="programs"><div class="wrap">
-<div class="gold-bar"></div>
-<h2 class="title">Training <span>Programs</span></h2>
-<p class="sub">Pick the program that matches your goal. Your trainer will guide you at every step. Online Training Available - All Pakistan.</p>
-<div class="progs">
-<div class="prog">Fat Loss & Weight Management</div>
-<div class="prog">Muscle Building & Physique</div>
-<div class="prog">Strength & Conditioning</div>
-<div class="prog">Functional Training</div>
-<div class="prog">Core & Abs Sculpting</div>
-<div class="prog">Flexibility & Mobility</div>
+<div class="label">WHY CHOOSE US</div>
+<h2>Everything A Serious Man<br>Needs To Build <span class="yellow">Strength</span></h2>
+<p class="sub">In one focused space. No distractions. Only results.</p>
+<div class="grid">
+<div class="card"><div class="icon">🏋️</div><h3>Modern Equipment</h3><p>Modern Gym Equipment in Karachi. Upgraded strength machines, free weights, and cardio stations, so every workout stays efficient and safe.</p></div>
+<div class="card"><div class="icon">🥗</div><h3>Custom Diet Plan</h3><p>Custom Diet Plan With Every Program. Your trainer builds a nutrition guide around your routine, budget, and daily schedule.</p></div>
+<div class="card"><div class="icon">💪</div><h3>Professional Training</h3><p>Professional Training Plan for Every Level. Structured plan from first-week fundamentals to advanced strength and muscle building.</p></div>
+<div class="card"><div class="icon">👊</div><h3>Mens Only - 100% Gents Only Gym</h3><p>Train in a comfortable, focused, brotherhood environment with no distractions. 100% Gents Only Gym in North Nazimabad.</p></div>
 </div>
 </div></section>
-<section id="physio" class="timing"><div class="wrap">
-<div class="gold-bar"></div>
-<h2 class="title">Physio <span>Services</span></h2>
-<p class="sub">NOW WITH GYM ACCESS! VISIT OUR NEAREST CENTER.<br>Professional physiotherapy - Appointments: 0312-2865302</p>
-<div class="progs">
-<div class="prog">Sports Injury Rehab</div>
-<div class="prog">Back & Neck Pain Relief</div>
-<div class="prog">Stroke Rehab</div>
-<div class="prog">Post-Surgery Physio</div>
-<div class="prog">Joint Stiffness & Pain Relief</div>
-<div class="prog">Muscular Weakness Recovery</div>
+
+<!-- TIMING + ADDRESS -->
+<section id="timing" style="padding-top:0"><div class="wrap">
+<div class="label">GYM TIMING</div>
+<h2>Know Before You Come</h2>
+<div class="timing">
+<div class="timing-row"><div><b>GENTS TIMING</b><br><small style="color:#aaa">Morning Session - Open 7 Days</small></div><span>8:00 AM - 11:00 AM</span></div>
+<div class="timing-row"><div><b>GENTS TIMING</b><br><small style="color:#aaa">Evening Session - Open 7 Days - Gents Only</small></div><span>5:00 PM - 1:00 AM</span></div>
 </div>
-<div style="margin-top:16px;background:#000;border:1px solid var(--gold);padding:16px;border-radius:8px;text-align:center">
-<b>🏠 HOME SERVICES ALSO AVAILABLE</b><br><span style="color:var(--muted)">(Separate Charges Apply)</span><br><br>
-<b>🏋️ IN-CENTER GYM ACCESS ALSO AVAILABLE</b><br><span style="color:var(--muted)">(Separate Charges Apply)</span>
-</div>
-</div></section><section id="plans" class="timing"><div class="wrap">
-<div class="gold-bar"></div>
-<h2 class="title">Membership <span>Plans</span></h2>
-<p class="sub">Simple, affordable pricing for every budget.</p>
-<div class="plans">
-<article class="plan"><h3>Admission Fee</h3><div class="per">One Time</div><div class="price"><small>Rs.</small>1,000</div><ul><li>Gym Floor Access</li><li>Trainer Guidance</li></ul><a class="btn btn-line" href="https://wa.me/923282969137?text=Assalam-o-Alaikum%2C%20mujhe%20UK%20Fitness%20Zone%20join%20karna%20hai" target="_blank">Join Now</a></article>
-<article class="plan"><h3>Day Pass</h3><div class="per">1 Day Pass</div><div class="price"><small>Rs.</small>200</div><ul><li>Gym Floor Access</li><li>Strength Machines</li></ul><a class="btn btn-line" href="https://wa.me/923282969137?text=Assalam-o-Alaikum%2C%20mujhe%20UK%20Fitness%20Zone%20join%20karna%20hai" target="_blank">Join Now</a></article>
-<article class="plan"><h3>Week Pass</h3><div class="per">1 Week Pass</div><div class="price"><small>Rs.</small>1,000</div><ul><li>Gym Floor Access</li><li>Trainer Guidance</li><li>Locker Available</li></ul><a class="btn btn-line" href="https://wa.me/923282969137?text=Assalam-o-Alaikum%2C%20mujhe%20UK%20Fitness%20Zone%20join%20karna%20hai" target="_blank">Join Now</a></article>
-<article class="plan hot"><span class="badge">MOST POPULAR</span><h3>Monthly</h3><div class="per">Monthly Fee</div><div class="price"><small>Rs.</small>1,200</div><ul><li>Gym Floor Access</li><li>Strength Machines</li><li>Trainer Guidance</li><li>Locker Available</li></ul><a class="btn btn-gold" href="https://wa.me/923282969137?text=Assalam-o-Alaikum%2C%20mujhe%20UK%20Fitness%20Zone%20join%20karna%20hai" target="_blank">Join Now</a></article>
-<article class="plan"><h3>3 Months Package</h3><div class="per">3 Months Package</div><div class="price"><small>Rs.</small>3,500</div><ul><li>Gym Floor Access</li><li>Strength + Cardio</li><li>Group Training</li><li>Trainer Guidance</li><li>Locker Included</li></ul><a class="btn btn-line" href="https://wa.me/923282969137?text=Assalam-o-Alaikum%2C%20mujhe%20UK%20Fitness%20Zone%20join%20karna%20hai" target="_blank">Join Now</a></article>
-<article class="plan hot"><span class="badge">BEST VALUE</span><h3>Annual Package</h3><div class="per">Annual Package</div><div class="price"><small>Rs.</small>12,000</div><ul><li>Full Gym Floor Access</li><li>Strength + Cardio</li><li>Personal Training</li><li>Diet Plan Support</li><li>Locker Included</li></ul><a class="btn btn-gold" href="https://wa.me/923282969137?text=Assalam-o-Alaikum%2C%20mujhe%20UK%20Fitness%20Zone%20join%20karna%20hai" target="_blank">Join Now</a></article>
-</div>
-<div class="poster"><h3>Payment</h3><p style="color:var(--muted)">JazzCash: 0328-2969137 (Muhammad Ubaid Khan)<br>Bank Transfer: Details ke liye WhatsApp karein</p></div>
-</div></section>
-<section id="reviews" class="timing"><div class="wrap">
-<div class="gold-bar"></div>
-<h2 class="title">Members <span>Reviews</span></h2>
-<div style="text-align:center;margin-bottom:28px">
-<div style="color:#f2cf6b;font-size:44px;letter-spacing:4px">★★★★★</div>
-<div style="font-family:'Barlow Condensed',sans-serif;font-size:36px;font-weight:800">5.0 / 5.0 Rating</div>
-<p style="color:var(--muted)">Rated 5 Stars by our Members - UK Fitness Zone, North Nazimabad</p>
-<a href="https://maps.app.goo.gl/QYSbLWgonNka5twz9" target="_blank" style="display:inline-block;margin-top:12px;color:#f2cf6b;font-weight:600">📍 See Reviews on Google Maps →</a>
-</div>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px">
-<div style="background:#000;border:1px solid var(--gold);padding:22px;border-radius:8px"><div style="color:#f2cf6b;font-size:20px">★★★★★</div><p style="margin:10px 0">"Best gym in North Nazimabad. Trainer bohat acha guide karta hai, diet plan bhi deta hai."</p><b>- Ahmed K.</b><br><span style="color:var(--muted);font-size:13px">Member - Muscle Building</span></div>
-<div style="background:#000;border:1px solid var(--gold);padding:22px;border-radius:8px"><div style="color:#f2cf6b;font-size:20px">★★★★★</div><p style="margin:10px 0">"Machines saaf aur naya equipment hai. Gents only environment best hai, koi disturbance nahi."</p><b>- Bilal S.</b><br><span style="color:var(--muted);font-size:13px">Member - Fat Loss</span></div>
-<div style="background:#000;border:1px solid var(--gold);padding:22px;border-radius:8px"><div style="color:#f2cf6b;font-size:20px">★★★★★</div><p style="margin:10px 0">"Physio se mera back pain theek hua. Highly recommended gym aur physio center."</p><b>- Usman M.</b><br><span style="color:var(--muted);font-size:13px">Member - Physio + Gym</span></div>
+<div class="timing" style="margin-top:14px">
+<div class="label">ADDRESS</div>
+<h3 style="font-size:20px;line-height:1.4">Plot No. 178, Moosa Colony Block 4,<br>Near City College, North Nazimabad, Karachi</h3>
+<p style="color:#bbb;margin:10px 0;font-size:14px">Call: <b style="color:#fff">0312-2865302</b> | WhatsApp: <b style="color:#fff">0328-2969137</b></p>
+<a class="btn" href="https://maps.google.com/?q=UK+Fitness+Zone+Moosa+Colony+North+Nazimabad+Karachi" target="_blank">📍 View On Google Maps</a>
 </div>
 </div></section>
-<section id="gallery"><div class="wrap">
-<div class="gold-bar"></div>
-<h2 class="title">Inside <span>The Gym</span></h2>
-<p class="sub">Take a look at the floor, the machines and the atmosphere.</p>
-<div class="gallery">
-<figure><img src="https://i.postimg.cc/Kkx1vy1k/IMG-20261210-WA0045.jpg" alt="UK Fitness Zone Gym Floor" loading="lazy"></figure>
-<figure><img src="https://i.postimg.cc/VrmJLcJK/IMG-20261210-WA0046.jpg" alt="UK Fitness Zone Equipment" loading="lazy"></figure>
-<figure><img src="https://i.postimg.cc/LY2J6MJD/IMG-20261210-WA0047.jpg" alt="UK Fitness Zone Training Area" loading="lazy"></figure>
-<figure><img src="https://i.postimg.cc/7G9f5Q7y/IMG-20261210-WA0051.jpg" alt="UK Fitness Zone Machines" loading="lazy"></figure>
-<figure><img src="https://i.postimg.cc/WF8hdfZY/IMG-20261210-WA0052.jpg" alt="UK Fitness Zone Interior" loading="lazy"></figure>
-<figure><img src="https://i.postimg.cc/3k04t1Mf/IMG-20261210-WA0053.jpg" alt="UK Fitness Zone Workout" loading="lazy"></figure>
-<figure><img src="https://i.postimg.cc/rDR0fj6W/IMG-20261210-WA0054.jpg" alt="UK Fitness Zone" loading="lazy"></figure>
-<figure><img src="https://i.postimg.cc/pm5hsCNm/IMG-20261210-WA0055.jpg" alt="UK Fitness Zone" loading="lazy"></figure>
-<figure><img src="https://i.postimg.cc/LJgYxDdg/IMG-20261210-WA0056.jpg" alt="UK Fitness Zone" loading="lazy"></figure>
-<figure><img src="https://i.postimg.cc/21Lb0Gpc/IMG-20261210-WA0057.jpg" alt="UK Fitness Zone" loading="lazy"></figure>
-<figure><img src="https://i.postimg.cc/sBFBqWy6/IMG-20261210-WA0058.jpg" alt="UK Fitness Zone" loading="lazy"></figure>
-<figure><img src="https://i.postimg.cc/mcxcJ9Rj/IMG-20261210-WA0059.jpg" alt="UK Fitness Zone" loading="lazy"></figure>
-<figure><img src="https://i.postimg.cc/MnfM95ks/IMG-20261210-WA0060.jpg" alt="UK Fitness Zone" loading="lazy"></figure>
-<figure><img src="https://i.postimg.cc/Z9k92N4Z/IMG-20261210-WA0061.jpg" alt="UK Fitness Zone" loading="lazy"></figure>
-</div></div></section>
-<section id="supplements"><div class="wrap">
-<div class="gold-bar"></div>
-<h2 class="title">Supplement <span>Supply</span></h2>
-<p class="sub">100% Original Supplements - Gym se hi lein, original ki guarantee ke saath. Price ke liye WhatsApp karein.</p>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px">
-<div style="background:#0d0d0d;border:1px solid #2a2410;border-radius:8px;overflow:hidden"><img src="https://i.postimg.cc/bSQpBm0V/IMG-20261210-WA0135.jpg" alt="Supplement" style="width:100%;aspect-ratio:1/1;object-fit:cover"><div style="padding:16px"><h3 style="font-size:22px;text-transform:uppercase;color:#f2cf6b">Whey Protein</h3><p style="color:#a9a290;font-size:14px;margin:6px 0">Muscle Building & Recovery</p><div style="font-size:18px;font-weight:700">Price: WhatsApp pe poochein</div><a href="https://wa.me/923282969137?text=Assalam-o-Alaikum%2C%20mujhe%20Whey%20Protein%20ki%20price%20bataein" target="_blank" style="display:block;text-align:center;margin-top:12px;background:#d4a62a;color:#000;font-family:'Barlow Condensed',sans-serif;font-weight:800;padding:10px;border-radius:4px">ORDER ON WHATSAPP</a></div></div>
-<div style="background:#0d0d0d;border:1px solid #2a2410;border-radius:8px;overflow:hidden"><img src="https://i.postimg.cc/WqMTH5m7/IMG-20261210-WA0136.jpg" alt="Supplement" style="width:100%;aspect-ratio:1/1;object-fit:cover"><div style="padding:16px"><h3 style="font-size:22px;text-transform:uppercase;color:#f2cf6b">Demon BCAA</h3><p style="color:#a9a290;font-size:14px;margin:6px 0">Energy + Recovery</p><div style="font-size:18px;font-weight:700">Price: WhatsApp pe poochein</div><a href="https://wa.me/923282969137?text=Assalam-o-Alaikum%2C%20mujhe%20Demon%20BCAA%20ki%20price%20bataein" target="_blank" style="display:block;text-align:center;margin-top:12px;background:#d4a62a;color:#000;font-family:'Barlow Condensed',sans-serif;font-weight:800;padding:10px;border-radius:4px">ORDER ON WHATSAPP</a></div></div>
-<div style="background:#0d0d0d;border:1px solid #2a2410;border-radius:8px;overflow:hidden"><img src="https://i.postimg.cc/V0jmVK99/IMG-20261210-WA0137.jpg" alt="Supplement" style="width:100%;aspect-ratio:1/1;object-fit:cover"><div style="padding:16px"><h3 style="font-size:22px;text-transform:uppercase;color:#f2cf6b">C4 Pre-Workout</h3><p style="color:#a9a290;font-size:14px;margin:6px 0">Extra Pump & Focus</p><div style="font-size:18px;font-weight:700">Price: WhatsApp pe poochein</div><a href="https://wa.me/923282969137?text=Assalam-o-Alaikum%2C%20mujhe%20C4%20Pre-Workout%20ki%20price%20bataein" target="_blank" style="display:block;text-align:center;margin-top:12px;background:#d4a62a;color:#000;font-family:'Barlow Condensed',sans-serif;font-weight:800;padding:10px;border-radius:4px">ORDER ON WHATSAPP</a></div></div>
-<div style="background:#0d0d0d;border:1px solid #2a2410;border-radius:8px;overflow:hidden"><img src="https://i.postimg.cc/xNr95wmX/IMG-20261210-WA0138.jpg" alt="Supplement" style="width:100%;aspect-ratio:1/1;object-fit:cover"><div style="padding:16px"><h3 style="font-size:22px;text-transform:uppercase;color:#f2cf6b">Omega 3 Fish Oil</h3><p style="color:#a9a290;font-size:14px;margin:6px 0">Joints & Heart Health</p><div style="font-size:18px;font-weight:700">Price: WhatsApp pe poochein</div><a href="https://wa.me/923282969137?text=Assalam-o-Alaikum%2C%20mujhe%20Omega%203%20ki%20price%20bataein" target="_blank" style="display:block;text-align:center;margin-top:12px;background:#d4a62a;color:#000;font-family:'Barlow Condensed',sans-serif;font-weight:800;padding:10px;border-radius:4px">ORDER ON WHATSAPP</a></div></div>
-<div style="background:#0d0d0d;border:1px solid #2a2410;border-radius:8px;overflow:hidden"><img src="https://i.postimg.cc/jnVRcpfd/IMG-20261210-WA0139.jpg" alt="Supplement" style="width:100%;aspect-ratio:1/1;object-fit:cover"><div style="padding:16px"><h3 style="font-size:22px;text-transform:uppercase;color:#f2cf6b">EAA + Gluta</h3><p style="color:#a9a290;font-size:14px;margin:6px 0">Full Recovery</p><div style="font-size:18px;font-weight:700">Price: WhatsApp pe poochein</div><a href="https://wa.me/923282969137?text=Assalam-o-Alaikum%2C%20mujhe%20EAA%20Gluta%20ki%20price%20bataein" target="_blank" style="display:block;text-align:center;margin-top:12px;background:#d4a62a;color:#000;font-family:'Barlow Condensed',sans-serif;font-weight:800;padding:10px;border-radius:4px">ORDER ON WHATSAPP</a></div></div>
-<div style="background:#0d0d0d;border:1px solid #2a2410;border-radius:8px;overflow:hidden"><img src="https://i.postimg.cc/6249dW8t/IMG-20261210-WA0142.jpg" alt="Supplement" style="width:100%;aspect-ratio:1/1;object-fit:cover"><div style="padding:16px"><h3 style="font-size:22px;text-transform:uppercase;color:#f2cf6b">Mass Gainer</h3><p style="color:#a9a290;font-size:14px;margin:6px 0">Weight Gain</p><div style="font-size:18px;font-weight:700">Price: WhatsApp pe poochein</div><a href="https://wa.me/923282969137?text=Assalam-o-Alaikum%2C%20mujhe%20Mass%20Gainer%20ki%20price%20bataein" target="_blank" style="display:block;text-align:center;margin-top:12px;background:#d4a62a;color:#000;font-family:'Barlow Condensed',sans-serif;font-weight:800;padding:10px;border-radius:4px">ORDER ON WHATSAPP</a></div></div>
-</div>
-<div style="margin-top:20px;background:#000;border:1px solid var(--gold);padding:16px;border-radius:8px;text-align:center">
-<b>🏋️ GYM MEMBERS KO SPECIAL DISCOUNT</b><br>
-<span style="color:var(--muted)">Gym join karne pe supplement pe discount milega. Home Delivery bhi available hai.</span><br>
-<a href="https://wa.me/923282969137?text=Assalam-o-Alaikum%2C%20mujhe%20supplement%20ki%20poori%20list%20bhejein" target="_blank" style="display:inline-block;margin-top:12px;background:#25d366;color:#fff;font-weight:800;padding:12px 24px;border-radius:4px">📲 POORI LIST WHATSAPP PE MANGWAYEIN</a>
+
+<!-- PROGRAMS -->
+<section id="programs" style="padding-top:0"><div class="wrap">
+<div class="label">TRAINING PROGRAMS</div>
+<h2>Pick The Program That<br>Matches Your Goal</h2>
+<p class="sub">Your trainer builds your program step by step. Online Training Available - All Pakistan.</p>
+<div class="prog">
+<div><b>FAT LOSS & WEIGHT MANAGEMENT</b><span>Burn fat, keep muscle, change your body shape</span></div>
+<div><b>MUSCLE BUILDING & PHYSIQUE</b><span>Hypertrophy, strength and proper form</span></div>
+<div><b>STRENGTH & CONDITIONING</b><span>Become stronger, faster and more powerful</span></div>
+<div><b>FUNCTIONAL TRAINING</b><span>Real-life strength, mobility and stamina</span></div>
+<div><b>CORE & ABS SCULPTING</b><span>Strong core, visible abs, better posture</span></div>
+<div><b>FLEXIBILITY & MOBILITY</b><span>Stay injury-free and move better</span></div>
 </div>
 </div></section>
-<section id="faq" class="timing"><div class="wrap">
-<div class="gold-bar"></div>
-<h2 class="title">Frequently Asked <span>Questions</span></h2>
-<div class="faq" style="margin-top:28px">
-<details open><summary>Is this gym only for men?</summary><p>Yes, UK Fitness Zone is 100% Gents Only gym.</p></details>
-<details><summary>What are gym timings for men?</summary><p>Our gym is open daily in 2 sessions - Morning 8 AM to 11 AM and Evening 5 PM to 1 AM for men only.</p></details>
-<details><summary>What are membership plans?</summary><p>Admission Rs. 1,000 (one time), Day Pass Rs. 200, Week Pass Rs. 1,000, Monthly Rs. 1,200, 3 Months Rs. 3,500 and Annual Rs. 12,000.</p></details>
-<details><summary>Can I book a free trial?</summary><p>Yes. Message us on WhatsApp at 0328-2969137 to book your free visit.</p></details>
-<details><summary>How to book personal training / physio?</summary><p>Message us on WhatsApp or call 0312-2865302 and we will set up your personal coaching / physio appointment. Home services also available (Separate Charges Apply).</p></details>
-<details><summary>Do you supply supplements?</summary><p>Yes, 100% original supplements available at gym. Price ke liye WhatsApp karein - 0328-2969137.</p></details>
-</div></div></section>
-<section class="contact" id="contact"><div class="wrap">
-<h2>Ready To Train?</h2>
-<p>Call or message us to book your free visit. Gents only, open 8 AM - 11 AM & 5 PM - 1 AM every day. Plot No. 178, Moosa Colony Block 4, Near City College, Karachi.</p>
-<div class="cta">
-<a class="btn b1" href="tel:03122865302">Call: 0312-2865302</a>
-<a class="btn b2" href="https://wa.me/923282969137?text=Assalam-o-Alaikum%2C%20mujhe%20UK%20Fitness%20Zone%20join%20karna%20hai" target="_blank">WhatsApp: 0328-2969137</a>
+
+<!-- PHYSIO -->
+<section id="physio" style="padding-top:0"><div class="wrap">
+<div class="physio">
+<div class="label" style="color:#000">PHYSIO SERVICES</div>
+<h2>Now With Gym Access!</h2>
+<p>Professional physiotherapy - Appointments: <b>0312-2865302</b><br>Visit Our Nearest Center. Home Services Also Available (Separate Charges Apply). In-Center Gym Access Also Available.</p>
+<div class="physio-list">
+<div>🏥 Sports Injury Rehab</div>
+<div>🦴 Back & Neck Pain Relief</div>
+<div>🧠 Stroke Rehab</div>
+<div>🩹 Post-Surgery Physio</div>
+<div>🦵 Joint Stiffness & Pain Relief</div>
+<div>💪 Muscular Weakness Recovery</div>
 </div>
-<p style="margin-top:18px">📍 Plot No. 178, Moosa Colony Block 4, Near City College, North Nazimabad, Karachi</p>
-<a href="https://maps.app.goo.gl/QYSbLWgonNka5twz9" target="_blank" style="display:inline-block;margin-top:14px;background:#000;color:#f2cf6b;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:18px;letter-spacing:1px;padding:12px 24px;border-radius:4px">📌 OPEN LOCATION IN MAPS</a>
+<div style="margin-top:18px"><a href="https://wa.me/923122865302?text=Assalam-o-Alaikum!%20I%20want%20to%20book%20a%20Physio%20appointment" style="background:#000;color:#FFC107;padding:14px 22px;border-radius:6px;font-weight:800;display:inline-block">BOOK PHYSIO APPOINTMENT →</a></div>
+</div><!-- MEMBERSHIP PLANS -->
+<section id="plans" style="padding-top:0"><div class="wrap">
+<div class="label">MEMBERSHIP PLANS</div>
+<h2>Simple. Affordable Pricing<br>For Every <span class="yellow">Budget</span></h2>
+<p class="sub">No hidden charges. Join today, train today.</p>
+<div class="grid">
+
+<div class="card"><h3>ADMISSION FEE</h3><p>One Time</p><div style="font-size:38px;font-weight:800;margin:12px 0">Rs. <span class="yellow">1,000</span></div><p>✓ Gym Floor Access<br>✓ Trainer Guidance<br>✓ Strength Machines</p><br><a class="btn-outline" href="https://wa.me/923282969137?text=I%20want%20to%20join%20UK%20Fitness%20Zone%20-%20Admission">JOIN NOW</a></div>
+
+<div class="card"><h3>DAY PASS</h3><p>1 Day Pass</p><div style="font-size:38px;font-weight:800;margin:12px 0">Rs. <span class="yellow">200</span></div><p>✓ Gym Floor Access<br>✓ Trainer Guidance<br>✓ Try Before You Join</p><br><a class="btn-outline" href="https://wa.me/923282969137?text=I%20want%20Day%20Pass%20-%20Rs%20200">JOIN NOW</a></div>
+
+<div class="card"><h3>WEEK PASS</h3><p>1 Week Pass</p><div style="font-size:38px;font-weight:800;margin:12px 0">Rs. <span class="yellow">1,000</span></div><p>✓ Gym Floor Access<br>✓ Strength Machines<br>✓ Trainer Guidance</p><br><a class="btn-outline" href="https://wa.me/923282969137?text=I%20want%20Week%20Pass%20-%20Rs%201000">JOIN NOW</a></div>
+
+<div class="card" style="border:2px solid #FFC107;position:relative"><div style="position:absolute;top:-12px;left:18px;background:#FFC107;color:#000;font-size:11px;font-weight:800;padding:5px 10px;border-radius:20px">MOST POPULAR</div><h3>MONTHLY</h3><p>Monthly Fee</p><div style="font-size:38px;font-weight:800;margin:12px 0">Rs. <span class="yellow">1,200</span></div><p>✓ Gym Floor Access<br>✓ Strength + Cardio<br>✓ Trainer Guidance<br>✓ Locker Available</p><br><a class="btn" href="https://wa.me/923282969137?text=I%20want%20Monthly%20Plan%20-%20Rs%201200">JOIN NOW</a></div>
+
+<div class="card" style="border:2px solid #FFC107;position:relative"><div style="position:absolute;top:-12px;left:18px;background:#fff;color:#000;font-size:11px;font-weight:800;padding:5px 10px;border-radius:20px">BEST VALUE</div><h3>3 MONTHS PACKAGE</h3><p>3 Months Package</p><div style="font-size:38px;font-weight:800;margin:12px 0">Rs. <span class="yellow">3,500</span></div><p>✓ Gym Floor Access<br>✓ Strength + Cardio<br>✓ Personal Training<br>✓ Diet Plan<br>✓ Locker Included</p><br><a class="btn" href="https://wa.me/923282969137?text=I%20want%203%20Months%20Package%20-%20Rs%203500">JOIN NOW</a></div>
+
+<div class="card"><h3>ANNUAL PACKAGE</h3><p>Annual Package</p><div style="font-size:38px;font-weight:800;margin:12px 0">Rs. <span class="yellow">12,000</span></div><p>✓ Full Gym Access<br>✓ Strength + Cardio<br>✓ Group Training<br>✓ Personal Training<br>✓ Diet Plan<br>✓ Locker Included</p><br><a class="btn-outline" href="https://wa.me/923282969137?text=I%20want%20Annual%20Package%20-%20Rs%2012000">JOIN NOW</a></div>
+
+</div>
+<div class="card" style="margin-top:14px;background:#111"><h3>💳 PAYMENT</h3><p>JazzCash: <b style="color:#fff">0328-2969137</b> (Muhammad Ubaid Khan)<br>Bank Transfer details ke liye WhatsApp karein.<br><span style="font-size:12px">Screenshot bhej kar apni membership confirm karwayein.</span></p><br><a class="btn" href="https://wa.me/923282969137?text=I%20have%20sent%20payment%20for%20membership">SEND PAYMENT SCREENSHOT →</a></div>
 </div></section>
-</main>
-<footer>
-<b>U.K. FITNESS ZONE</b><br>
-<div style="color:#f2cf6b;font-size:18px;letter-spacing:2px;margin:8px 0">★★★★★ 5.0 Rating</div>
-Plot No. 178, Moosa Colony Block 4, Near City College, North Nazimabad, Karachi<br>
-Call: 0312-2865302 | WhatsApp: 0328-2969137<br><br>
-<a href="https://maps.app.goo.gl/QYSbLWgonNka5twz9" target="_blank" style="color:#f2cf6b">📍 View Location on Google Maps</a>
+
+<!-- REVIEWS -->
+<section id="reviews" style="padding-top:0"><div class="wrap">
+<div class="label">MEMBERS REVIEWS</div>
+<h2>5.0 / 5.0 <span class="yellow">Rating</span></h2>
+<p class="sub">Rated 5 Stars by our Members - UK Fitness Zone, North Nazimabad<br><a href="https://maps.google.com/?q=UK+Fitness+Zone+North+Nazimabad+Karachi" style="color:#FFC107;text-decoration:underline">📍 See Reviews on Google Maps →</a></p>
+<div class="grid">
+<div class="card"><div style="color:#FFC107">★★★★★</div><p style="margin-top:10px">"Best gym in North Nazimabad. Trainer boht acha guide karta hai, diet plan bhi deta hai."</p><p style="margin-top:10px"><b>- Ahmed K.</b></p></div>
+<div class="card"><div style="color:#FFC107">★★★★★</div><p style="margin-top:10px">"Machines saaf aur naya equipment hai. Gents only hai is liye full focus se workout hota hai."</p><p style="margin-top:10px"><b>- Bilal A.</b></p></div>
+<div class="card"><div style="color:#FFC107">★★★★★</div><p style="margin-top:10px">"Highly recommended gym + physio center. Back pain me boht farq para."</p><p style="margin-top:10px"><b>- Usman M.</b><br><small style="color:#888">Member - Physio + Gym</small></p></div>
+</div>
+</div></section>
+
+<!-- GALLERY -->
+<section id="gallery" style="padding-top:0"><div class="wrap">
+<div class="label">INSIDE THE GYM</div>
+<h2>Take A Look At The Floor,<br>The Machines & <span class="yellow">The Atmosphere</span></h2>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px">
+<img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&q=80" style="border-radius:10px;height:180px;width:100%;object-fit:cover">
+<img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?w=800&q=80" style="border-radius:10px;height:180px;width:100%;object-fit:cover">
+<img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=800&q=80" style="border-radius:10px;height:180px;width:100%;object-fit:cover">
+<img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=800&q=80" style="border-radius:10px;height:180px;width:100%;object-fit:cover">
+<img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?w=800&q=80" style="border-radius:10px;height:180px;width:100%;object-fit:cover">
+<img src="https://images.unsplash.com/photo-1584735935682-2f2b69dff9d2?w=800&q=80" style="border-radius:10px;height:180px;width:100%;object-fit:cover">
+</div>
+<p style="color:#888;font-size:13px;margin-top:12px">Client ki asli gym photos baad me yahan laga dena - abhi demo photos lagi hui hain.</p>
+</div></section>
+
+<!-- FAQ -->
+<section id="faq" style="padding-top:0"><div class="wrap">
+<div class="label">FREQUENTLY ASKED QUESTIONS</div>
+<h2>Questions? <span class="yellow">Answered.</span></h2>
+<div style="margin-top:20px">
+<div class="faq" style="border:1px solid #222;border-radius:10px;margin-bottom:10px;overflow:hidden"><div onclick="toggleFaq(this)" style="padding:16px;display:flex;justify-content:space-between;cursor:pointer;font-weight:700"><span>Is this gym only for men?</span><span>+</span></div><div class="ans" style="display:none;padding:0 16px 16px;color:#bbb;font-size:14px;line-height:1.6">Yes, UK Fitness Zone is 100% Gents Only gym.</div></div>
+<div class="faq" style="border:1px solid #222;border-radius:10px;margin-bottom:10px;overflow:hidden"><div onclick="toggleFaq(this)" style="padding:16px;display:flex;justify-content:space-between;cursor:pointer;font-weight:700"><span>What are gym timings for men?</span><span>+</span></div><div class="ans" style="display:none;padding:0 16px 16px;color:#bbb;font-size:14px;line-height:1.6">Morning: 8 AM - 11 AM & Evening: 5 PM - 1 AM. Open 7 Days.</div></div>
+<div class="faq" style="border:1px solid #222;border-radius:10px;margin-bottom:10px;overflow:hidden"><div onclick="toggleFaq(this)" style="padding:16px;display:flex;justify-content:space-between;cursor:pointer;font-weight:700"><span>What are membership plans?</span><span>+</span></div><div class="ans" style="display:none;padding:0 16px 16px;color:#bbb;font-size:14px;line-height:1.6">Admission Rs 1,000 | Day Rs 200 | Week Rs 1,000 | Monthly Rs 1,200 | 3 Months Rs 3,500 | Annual Rs 12,000</div></div>
+<div class="faq" style="border:1px solid #222;border-radius:10px;margin-bottom:10px;overflow:hidden"><div onclick="toggleFaq(this)" style="padding:16px;display:flex;justify-content:space-between;cursor:pointer;font-weight:700"><span>Can I book a free trial?</span><span>+</span></div><div class="ans" style="display:none;padding:0 16px 16px;color:#bbb;font-size:14px;line-height:1.6">Yes! Book Your Free Visit on WhatsApp 0328-2969137 and come for a free tour + trial.</div></div>
+<div class="faq" style="border:1px solid #222;border-radius:10px;margin-bottom:10px;overflow:hidden"><div onclick="toggleFaq(this)" style="padding:16px;display:flex;justify-content:space-between;cursor:pointer;font-weight:700"><span>How to book personal training / physio?</span><span>+</span></div><div class="ans" style="display:none;padding:0 16px 16px;color:#bbb;font-size:14px;line-height:1.6">Call: 0312-2865302 or WhatsApp: 0328-2969137 for Personal Training & Physio appointments. Home service also available.</div></div>
+</div>
+</div></section>
+
+<!-- READY TO TRAIN -->
+<section id="contact" style="padding:0"><div style="background:#FFC107;color:#000;padding:45px 20px;text-align:center">
+<h2 style="color:#000;font-size:34px">READY TO TRAIN?</h2>
+<p style="color:#333;line-height:1.6;margin:10px 0">Gents only, open 8 AM - 11 AM & 5 PM - 1 AM every day.<br>Plot No. 178, Moosa Colony Block 4, Near City College, North Nazimabad, Karachi.</p>
+<div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px">
+<a href="tel:03122865302" style="background:#000;color:#FFC107;padding:14px 22px;border-radius:6px;font-weight:800">CALL: 0312-2865302</a>
+<a href="https://wa.me/923282969137" style="background:#000;color:#FFC107;padding:14px 22px;border-radius:6px;font-weight:800">WHATSAPP: 0328-2969137</a>
+</div>
+<a href="https://maps.google.com/?q=UK+Fitness+Zone+Moosa+Colony+North+Nazimabad+Karachi" target="_blank" style="display:inline-block;margin-top:14px;background:#000;color:#fff;padding:13px 22px;border-radius:6px;font-weight:700">📍 OPEN LOCATION IN MAPS</a>
+</div></section>
+
+<!-- FOOTER -->
+<footer style="background:#000;padding:30px 18px;text-align:center;border-top:1px solid #222">
+<div style="font-family:'Oswald';font-size:22px;font-weight:700"><span style="background:#FFC107;color:#000;padding:2px 7px;border-radius:4px">UK</span> FITNESS ZONE</div>
+<div style="color:#FFC107;margin:10px 0">★★★★★ 5.0 Rating</div>
+<p style="color:#aaa;font-size:13px;line-height:1.7">Plot No. 178, Moosa Colony Block 4, Near City College, North Nazimabad, Karachi<br>Call: 0312-2865302 | WhatsApp: 0328-2969137<br><a href="https://maps.google.com/?q=UK+Fitness+Zone+Moosa+Colony+North+Nazimabad+Karachi" style="color:#FFC107">📍 View Location on Google Maps</a></p>
+<p style="color:#666;font-size:12px;margin-top:16px">© 2026 UK Fitness Zone - All Rights Reserved | Gents Only Gym - North Nazimabad, Karachi</p>
 </footer>
+
+<!-- WHATSAPP FLOAT -->
+<a href="https://wa.me/923282969137?text=Assalam-o-Alaikum!%20I%20want%20to%20join%20UK%20Fitness%20Zone" style="position:fixed;bottom:20px;right:20px;background:#25D366;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:30px;z-index:999;box-shadow:0 5px 20px rgba(0,0,0,.5)">💬</a>
+
 <script>
-document.getElementById('burger').onclick=()=>document.getElementById('menu').classList.toggle('open');
-document.querySelectorAll('#menu a').forEach(a=>a.onclick=()=>document.getElementById('menu').classList.remove('open'));
+let cur=0;const bgs=document.querySelectorAll('.hero-bg');const dots=document.querySelectorAll('.dot');
+function show(n){cur=(n+bgs.length)%bgs.length;bgs.forEach((b,i)=>b.classList.toggle('active',i===cur));dots.forEach((d,i)=>d.classList.toggle('active',i===cur));}
+function changeSlide(d){show(cur+d)}function goSlide(n){show(n)}
+setInterval(()=>show(cur+1),5000);
+function toggleFaq(el){let ans=el.nextElementSibling;let open=ans.style.display==='block';document.querySelectorAll('.ans').forEach(a=>a.style.display='none');ans.style.display=open?'none':'block';}
 </script>
-</body> 
-                                                         </html>
+</body>
+                                                        </html>
+</div></section>
